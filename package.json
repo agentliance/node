@@ -1,0 +1,45 @@
+{
+  "name": "@agentliance/node",
+  "version": "0.1.3",
+  "type": "module",
+  "description": "Zero-dependency remote node client for Agentliance — connect coding agents on any VPS, CI, or cloud VM over an end-to-end encrypted relay (MCP + ACP)",
+  "homepage": "https://github.com/agentliance/node",
+  "bugs": {
+    "url": "https://github.com/agentliance/node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentliance/node.git"
+  },
+  "author": {
+    "name": "Emad Felaya",
+    "email": "emad.felaya@gmail.com"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "agentliance",
+    "acp",
+    "mcp",
+    "coding-agents",
+    "remote-node",
+    "e2ee"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "aln-node": "bin/aln-node.mjs"
+  },
+  "files": [
+    "bin/aln-node.mjs",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "sync": "node ../../scripts/sync-node-package.mjs"
+  }
+}
